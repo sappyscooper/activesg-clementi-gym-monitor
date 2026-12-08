@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T08:42:15+00:00",
+  "checked_at": "2026-12-08T20:31:32+00:00",
   "status": "blocked",
-  "message": "ActiveSG did not return capacity data: ActiveSG page did not render facility list. Title='Just a moment...'; body='activesg.gov.sg\\nPerforming security verification\\n\\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\\n\\nRay ID: a66a78af5a93d883\\nPerformance and Security by Cloudflare\\nPrivacy'",
+  "message": "ActiveSG did not return capacity data: ActiveSG page did not render facility list. Title='Just a moment...'; body='activesg.gov.sg\\nPerforming security verification\\n\\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\\n\\nRay ID: a66e87aab8bcea42\\nPerformance and Security by Cloudflare\\nPrivacy'",
   "reading": null
 }
