@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T02:26:55+00:00",
+  "generated_at": "2026-12-21T02:30:59+00:00",
   "source_url": "https://activesg.gov.sg/gym-pool-crowd",
   "reading": {
-    "scraped_at": "2026-12-20T02:26:55+00:00",
-    "source_updated_at": "2026-12-20T10:26:00+08:00",
+    "scraped_at": "2026-12-21T02:30:59+00:00",
+    "source_updated_at": "2026-12-21T10:30:00+08:00",
     "facility": "Clementi ActiveSG Gym",
     "status": "open",
-    "capacity_percentage": "53",
-    "badge_text": "53% full",
-    "raw_text": "{\"id\":\"EcBGtBDRSadwhso2WV0Tk\",\"name\":\"Clementi ActiveSG Gym\",\"capacityPercentage\":53,\"type\":\"gym\",\"isClosed\":false}",
+    "capacity_percentage": "66",
+    "badge_text": "66% full",
+    "raw_text": "{\"id\":\"EcBGtBDRSadwhso2WV0Tk\",\"name\":\"Clementi ActiveSG Gym\",\"capacityPercentage\":66,\"type\":\"gym\",\"isClosed\":false}",
     "source": "api_response"
   }
 }
